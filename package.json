@@ -2,6 +2,9 @@
   "name": "conway-game-of-life",
   "version": "1.0.0",
   "description": "",
+  "bin": {
+    "conway": "./src/index.tsx"
+  },
   "main": "index.js",
   "directories": {
     "doc": "docs"
